@@ -39,7 +39,7 @@ Then open http://127.0.0.1:8981/
 
 **Contact / quote form.** `#quote-form` is front-end only. In `script.js`, the submit handler prevents the default action and shows a sample confirmation. Nothing is sent. To wire it later, replace that handler with a form service or backend.
 
-**Sample content.** Testimonials are labeled “Sample testimonial.” The license number (`CCB-000000`) is marked as a sample and is not a real credential. Project photographs are generated imagery for this demo, not a real portfolio. Phone `(555) 0142`, email `hello@bowerholt.example.com`, and the Millwright Road address are placeholders.
+**Sample content.** Testimonials are labeled “Sample testimonial.” The license number (`CCB-000000`) is marked as a sample and is not a real credential. Project photographs are generated imagery for this demo, not a real portfolio. Phone `(555) 555-0142`, email `hello@bowerholt.example.com`, and the Millwright Road address are placeholders.
 
 **Photographs.** Replace files in `images/` with real, approved project photos (keep the same filenames, or update the `src` attributes). Keep images reasonably small; the current WebP files are resized for a fast static site. Originals can be stored in `images/src/` (gitignored).
 
@@ -49,12 +49,12 @@ Then open http://127.0.0.1:8981/
 
 - **Name:** Bowerholt Construction
 - **Location:** Millwright District, Northhaven, Oregon (fictional)
-- **Phone:** (555) 0142
+- **Phone:** (555) 555-0142
 - **Email:** hello@bowerholt.example.com
 - **Palette:** espresso ink `#1A1511`, parchment `#F3EBE0`, copper `#C45C32`, forest `#2A3528`, brass `#C4A15A`
 
 
-**Photographs on GitHub.** The GitHub `push_files` tool only accepts text, so `images/*.webp` and `og-image.jpg` may be missing from the GitHub copy. They are committed in the local repo and are deployed to Cloudflare Pages.
+**Photographs on GitHub.** `images/*.webp` and `og-image.jpg` are committed in this repo and deployed to Cloudflare Pages.
 
 ## Deploy notes
 
