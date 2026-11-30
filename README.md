@@ -53,6 +53,9 @@ Then open http://127.0.0.1:8981/
 - **Email:** hello@bowerholt.example.com
 - **Palette:** espresso ink `#1A1511`, parchment `#F3EBE0`, copper `#C45C32`, forest `#2A3528`, brass `#C4A15A`
 
+
+**Photographs on GitHub.** The GitHub `push_files` tool only accepts text, so `images/*.webp` and `og-image.jpg` may be missing from the GitHub copy. They are committed in the local repo and are deployed to Cloudflare Pages.
+
 ## Deploy notes
 
 This repo is static and can be published from the repo root (no output directory). Do not deploy `_preview/` or `images/src/`. A custom 404 should point at `404.html`.
